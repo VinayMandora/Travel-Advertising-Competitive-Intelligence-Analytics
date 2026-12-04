@@ -1,0 +1,34 @@
+{
+  "data_mode": "synthetic demo",
+  "seed": 42,
+  "dates": [
+    "2025-01-06",
+    "2025-03-30"
+  ],
+  "source_rows": {
+    "hotels": 48,
+    "offers": 4032,
+    "competitor_quotes": 11003,
+    "advertising": 24192,
+    "search_sessions": 30240
+  },
+  "quality_checks_passed": 48,
+  "experiment": {
+    "srm_p_value": 0.9084364613771019,
+    "guardrail_margin_pp": -2,
+    "alpha": 0.05,
+    "srm_threshold": 0.01,
+    "decision": "Do not roll out yet; booking lift or click guardrail not established",
+    "unit": "search session",
+    "primary": "booking rate per assigned session"
+  },
+  "regression": {
+    "rows": 23616,
+    "clicks": 941589,
+    "hotel_clusters": 48,
+    "converged": true,
+    "excluded_rows": 576,
+    "formula": "Booking / ad click ~ price index (+10 points) + rating + stars + channel + device + market + week + weekend",
+    "interpretation": "Adjusted association; no causal claim. Hotel-cluster robust standard errors; 48 clusters in default simulation."
+  }
+}
