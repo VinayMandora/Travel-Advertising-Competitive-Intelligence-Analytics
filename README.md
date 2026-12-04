@@ -265,4 +265,4 @@ The [Expedia Personalized Hotel Search competition dataset](https://www.kaggle.c
 
 **Vinay Mandora** — Data Science Portfolio Project
 
-AI-assisted development and documentation. Distributed under the [MIT License](LICENSE).
+Distributed under the [MIT License](LICENSE).
